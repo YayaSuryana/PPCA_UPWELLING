@@ -1,0 +1,35 @@
+# ===== Virtual environment =====
+.venv/
+venv/
+env/
+
+# ===== Python cache =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ===== macOS =====
+.DS_Store
+._*
+
+# ===== Editor / IDE =====
+.vscode/
+.idea/
+
+# ===== File sementara Office / LaTeX =====
+~$*
+*.tmp
+*.aux
+*.log
+*.out
+*.toc
+
+# ===== Arsip pengumpulan (hasil zip, dibuat ulang tiap kali) =====
+*.zip
+
+# ===== Kredensial / environment =====
+.env
