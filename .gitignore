@@ -33,3 +33,6 @@ __pycache__/
 
 # ===== Kredensial / environment =====
 .env
+
+# ===== Dokumen panduan pribadi (tidak diunggah) =====
+docs/
