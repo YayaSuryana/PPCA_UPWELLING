@@ -36,3 +36,8 @@ __pycache__/
 
 # ===== Dokumen panduan pribadi (tidak diunggah) =====
 docs/
+
+# ===== Laporan (tidak diunggah ke git) =====
+laporan/
+Laporan*.pdf
+Laporan*.docx
